@@ -26,7 +26,7 @@ Un solo comando regenera `results/tabla_principal.csv` y las trazas en `traces/`
 
 ## Datos
 El entorno se construye desde **IHC4BC** (Akbarnejad et al., 2023), usando **solo Ki-67**.
-Los datos **no se versionan**, están almacenados en un disco externo (SSD). Instrucciones de descarga y estructura esperada ...
+Los datos **no se versionan**. Instrucciones de descarga y estructura esperada ...
 
 ## Estructura
 
