@@ -20,7 +20,7 @@ Requiere **Python 3.13**
 ## Reproducir la tabla principal
 
 ```bash
-python scripts/run_experiments.py --data <RUTA_SSD>/IHC4BC_Ki67
+python scripts/run_experiments.py --data <RUTA>/IHC4BC_Ki67
 ```
 Un solo comando regenera `results/tabla_principal.csv` y las trazas en `traces/`.
 
