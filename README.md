@@ -26,8 +26,11 @@ Un solo comando regenera `results/tabla_principal.csv` y las trazas en `traces/`
 
 ## Datos
 El entorno se construye desde **IHC4BC** (Akbarnejad et al., 2023), usando **solo Ki-67**.
-Los datos **no se versionan**. Instrucciones de descarga y estructura esperada ...
 
+Para descargar los datos
+```bash
+git clone https://gitlab.com/ihc4bc-dataset/labels.git <RUTA>/IHC4BC_Ki67/labels
+```
 ## Estructura
 
 ```
