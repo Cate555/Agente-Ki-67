@@ -1,0 +1,5 @@
+# Dependencias fijadas (Python 3.13). Versiones del entorno verificado.
+numpy==2.4.4
+scipy==1.18.1
+matplotlib==3.9.2    # para figuras / demo
+pytest==8.3.3        # pruebas unitarias

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agente-ki67"
+version = "0.1.0"
+description = "Agente de muestreo activo para estimar el índice Ki-67 (entorno IHC4BC)"
+authors = [{ name = "Vinka Azócar Drápela" }]
+requires-python = ">=3.13"
+dependencies = ["numpy", "scipy", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Instalación editable (para que `import agente_ki67` y pytest funcionen):
+#   pip install -e .
