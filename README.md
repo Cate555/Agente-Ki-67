@@ -43,18 +43,7 @@ agente-ki67-muestreo-activo/
 ## Fuentes y uso de IA
 
 ## Licencia
-Los datos de IHC4BC son **CC BY-NC-SA 4.0** y **no** se redistribuyen en este repositorio.
-
-## Hoja de ruta
-1. Scaffold.
-2. Cargador IHC4BC (`ihc4bc.py`) + entorno.
-3. Creencia Beta-Binomial + tests.
-4. Política VoI + criterio de detención + tests.
-5. Líneas base (grilla fija, greedy reactivo).
-6. Métricas + protocolo experimental (semillas, 30% reservado, ablación).
-7. Límites de seguridad (≥10 escenarios).
-8. Trazas + comando único de reproducción.
-9. Revisión final.
+Los datos de IHC4BC son **CC BY-NC-SA 4.0**.
 
 
 
