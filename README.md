@@ -43,8 +43,7 @@ agente-ki67-muestreo-activo/
 ## Fuentes y uso de IA
 
 ## Licencia
-Código bajo licencia **MIT** (ver [`LICENSE`](LICENSE)). Los datos de IHC4BC son
-**CC BY-NC-SA 4.0** y **no** se redistribuyen en este repositorio.
+Los datos de IHC4BC son **CC BY-NC-SA 4.0** y **no** se redistribuyen en este repositorio.
 
 ## Hoja de ruta
 1. Scaffold.
