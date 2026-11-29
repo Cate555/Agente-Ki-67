@@ -1,18 +1,5 @@
-"""Comando único: reproduce la tabla principal, guarda las trazas y chequea los límites.
+"""Comando único: reproduce la tabla principal, guarda las trazas y chequea los límites"""
 
-Uso:
-    python scripts/run_experiments.py --data <RUTA_SSD>/IHC4BC_Ki67/labels
-
-Genera:
-    results/tabla_principal.csv   (métricas por presupuesto y método, en el 30% reservado)
-    results/agencia.csv           (prueba de agencia: Wilcoxon agente vs grilla fija)
-    results/seguridad.csv         (violaciones de límites en >=10 escenarios)
-    traces/traza_exito.json, traza_falla.json, traza_seguridad.json  (las tres comentadas en el informe)
-    traces/episodios/B<presupuesto>/<paciente>_s<semilla>.json      (traza de TODOS los episodios
-        reservados del agente, con la misma semilla que produjo la tabla principal)
-    traces/episodios/indice.csv                                     (índice de esas trazas)
-
-"""
 from __future__ import annotations
 import argparse
 import csv
