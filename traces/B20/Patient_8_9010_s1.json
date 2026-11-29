@@ -1,0 +1,349 @@
+{
+  "episodio": "Patient_8_9010",
+  "presupuesto": 20,
+  "semilla": 701,
+  "hotspot_verdadero": {
+    "isla": 7,
+    "fila": 2,
+    "col": 1,
+    "indice": 0.2773
+  },
+  "reporte": {
+    "indice_hotspot_estimado": 0.25471698113207547,
+    "hotspot_estimado": [
+      3,
+      [
+        8,
+        8
+      ]
+    ],
+    "indice_global_estimado": 0.09261002744700653,
+    "observaciones": 20,
+    "desviacion_final": 0.029853809742257955
+  },
+  "err_hotspot_idx": 0.0225,
+  "acierto_isla": 0,
+  "err_hotspot_idx_grilla_mismo_episodio": 0.001,
+  "pasos": [
+    {
+      "paso": 0,
+      "accion": "observar_campo(isla=0, fila=2, col=0)",
+      "justificacion": "media=0.08, incertidumbre=0.23, ucb=0.54",
+      "valor_adquisicion": 0.5433,
+      "percepcion": {
+        "positivos": 14,
+        "nucleos": 200,
+        "fraccion": 0.07
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.0833,
+        "desviacion_hotspot": 0.0767,
+        "campos_observados": 1
+      }
+    },
+    {
+      "paso": 1,
+      "accion": "observar_campo(isla=1, fila=0, col=2)",
+      "justificacion": "media=0.08, incertidumbre=0.23, ucb=0.54",
+      "valor_adquisicion": 0.5433,
+      "percepcion": {
+        "positivos": 8,
+        "nucleos": 200,
+        "fraccion": 0.04
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.0833,
+        "desviacion_hotspot": 0.0767,
+        "campos_observados": 2
+      }
+    },
+    {
+      "paso": 2,
+      "accion": "observar_campo(isla=2, fila=0, col=4)",
+      "justificacion": "media=0.08, incertidumbre=0.23, ucb=0.54",
+      "valor_adquisicion": 0.5433,
+      "percepcion": {
+        "positivos": 0,
+        "nucleos": 200,
+        "fraccion": 0.0
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.0833,
+        "desviacion_hotspot": 0.0767,
+        "campos_observados": 3
+      }
+    },
+    {
+      "paso": 3,
+      "accion": "observar_campo(isla=3, fila=0, col=4)",
+      "justificacion": "media=0.08, incertidumbre=0.23, ucb=0.54",
+      "valor_adquisicion": 0.5433,
+      "percepcion": {
+        "positivos": 24,
+        "nucleos": 200,
+        "fraccion": 0.12
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.1179,
+        "desviacion_hotspot": 0.0767,
+        "campos_observados": 4
+      }
+    },
+    {
+      "paso": 4,
+      "accion": "observar_campo(isla=3, fila=1, col=0)",
+      "justificacion": "media=0.12, incertidumbre=0.23, ucb=0.58",
+      "valor_adquisicion": 0.5779,
+      "percepcion": {
+        "positivos": 4,
+        "nucleos": 200,
+        "fraccion": 0.02
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.1179,
+        "desviacion_hotspot": 0.0221,
+        "campos_observados": 5
+      }
+    },
+    {
+      "paso": 5,
+      "accion": "observar_campo(isla=3, fila=2, col=8)",
+      "justificacion": "media=0.10, incertidumbre=0.23, ucb=0.56",
+      "valor_adquisicion": 0.5551,
+      "percepcion": {
+        "positivos": 30,
+        "nucleos": 200,
+        "fraccion": 0.15
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.1462,
+        "desviacion_hotspot": 0.0242,
+        "campos_observados": 6
+      }
+    },
+    {
+      "paso": 6,
+      "accion": "observar_campo(isla=3, fila=8, col=8)",
+      "justificacion": "media=0.12, incertidumbre=0.23, ucb=0.58",
+      "valor_adquisicion": 0.5766,
+      "percepcion": {
+        "positivos": 53,
+        "nucleos": 200,
+        "fraccion": 0.265
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 7
+      }
+    },
+    {
+      "paso": 7,
+      "accion": "observar_campo(isla=3, fila=10, col=4)",
+      "justificacion": "media=0.19, incertidumbre=0.23, ucb=0.65",
+      "valor_adquisicion": 0.6516,
+      "percepcion": {
+        "positivos": 18,
+        "nucleos": 200,
+        "fraccion": 0.09
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 8
+      }
+    },
+    {
+      "paso": 8,
+      "accion": "observar_campo(isla=3, fila=5, col=5)",
+      "justificacion": "media=0.14, incertidumbre=0.23, ucb=0.60",
+      "valor_adquisicion": 0.6044,
+      "percepcion": {
+        "positivos": 52,
+        "nucleos": 200,
+        "fraccion": 0.26
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 9
+      }
+    },
+    {
+      "paso": 9,
+      "accion": "observar_campo(isla=3, fila=5, col=1)",
+      "justificacion": "media=0.14, incertidumbre=0.23, ucb=0.60",
+      "valor_adquisicion": 0.5998,
+      "percepcion": {
+        "positivos": 26,
+        "nucleos": 200,
+        "fraccion": 0.13
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 10
+      }
+    },
+    {
+      "paso": 10,
+      "accion": "observar_campo(isla=4, fila=0, col=0)",
+      "justificacion": "media=0.08, incertidumbre=0.23, ucb=0.54",
+      "valor_adquisicion": 0.5433,
+      "percepcion": {
+        "positivos": 5,
+        "nucleos": 200,
+        "fraccion": 0.025
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 11
+      }
+    },
+    {
+      "paso": 11,
+      "accion": "observar_campo(isla=5, fila=0, col=1)",
+      "justificacion": "media=0.08, incertidumbre=0.23, ucb=0.54",
+      "valor_adquisicion": 0.5433,
+      "percepcion": {
+        "positivos": 9,
+        "nucleos": 200,
+        "fraccion": 0.045
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 12
+      }
+    },
+    {
+      "paso": 12,
+      "accion": "observar_campo(isla=6, fila=0, col=5)",
+      "justificacion": "media=0.08, incertidumbre=0.23, ucb=0.54",
+      "valor_adquisicion": 0.5433,
+      "percepcion": {
+        "positivos": 40,
+        "nucleos": 200,
+        "fraccion": 0.2
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 13
+      }
+    },
+    {
+      "paso": 13,
+      "accion": "observar_campo(isla=6, fila=0, col=11)",
+      "justificacion": "media=0.19, incertidumbre=0.23, ucb=0.65",
+      "valor_adquisicion": 0.6533,
+      "percepcion": {
+        "positivos": 24,
+        "nucleos": 200,
+        "fraccion": 0.12
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 14
+      }
+    },
+    {
+      "paso": 14,
+      "accion": "observar_campo(isla=6, fila=3, col=0)",
+      "justificacion": "media=0.18, incertidumbre=0.23, ucb=0.64",
+      "valor_adquisicion": 0.6374,
+      "percepcion": {
+        "positivos": 27,
+        "nucleos": 200,
+        "fraccion": 0.135
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 15
+      }
+    },
+    {
+      "paso": 15,
+      "accion": "observar_campo(isla=6, fila=4, col=5)",
+      "justificacion": "media=0.16, incertidumbre=0.23, ucb=0.62",
+      "valor_adquisicion": 0.6211,
+      "percepcion": {
+        "positivos": 47,
+        "nucleos": 200,
+        "fraccion": 0.235
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 16
+      }
+    },
+    {
+      "paso": 16,
+      "accion": "observar_campo(isla=6, fila=9, col=6)",
+      "justificacion": "media=0.19, incertidumbre=0.23, ucb=0.65",
+      "valor_adquisicion": 0.6489,
+      "percepcion": {
+        "positivos": 33,
+        "nucleos": 200,
+        "fraccion": 0.165
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 17
+      }
+    },
+    {
+      "paso": 17,
+      "accion": "observar_campo(isla=6, fila=7, col=2)",
+      "justificacion": "media=0.17, incertidumbre=0.23, ucb=0.63",
+      "valor_adquisicion": 0.634,
+      "percepcion": {
+        "positivos": 36,
+        "nucleos": 200,
+        "fraccion": 0.18
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 18
+      }
+    },
+    {
+      "paso": 18,
+      "accion": "observar_campo(isla=6, fila=11, col=1)",
+      "justificacion": "media=0.17, incertidumbre=0.23, ucb=0.63",
+      "valor_adquisicion": 0.631,
+      "percepcion": {
+        "positivos": 28,
+        "nucleos": 200,
+        "fraccion": 0.14
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 19
+      }
+    },
+    {
+      "paso": 19,
+      "accion": "observar_campo(isla=6, fila=6, col=11)",
+      "justificacion": "media=0.17, incertidumbre=0.23, ucb=0.63",
+      "valor_adquisicion": 0.6259,
+      "percepcion": {
+        "positivos": 37,
+        "nucleos": 200,
+        "fraccion": 0.185
+      },
+      "estado_interno": {
+        "indice_hotspot_estimado": 0.2547,
+        "desviacion_hotspot": 0.0299,
+        "campos_observados": 20
+      }
+    }
+  ]
+}
