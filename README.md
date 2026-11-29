@@ -17,20 +17,25 @@ pip install -r requirements.txt
 ```
 Requiere **Python 3.13**
 
-## Reproducir la tabla principal
-
-```bash
-python scripts/run_experiments.py --data <RUTA>/IHC4BC_Ki67
-```
-Un solo comando regenera `results/tabla_principal.csv` y las trazas en `traces/`.
-
 ## Datos
 El entorno se construye desde **IHC4BC** (Akbarnejad et al., 2023), usando **solo Ki-67**.
-
-Para descargar los datos
+Los datos (CC BY-NC-SA 4.0) no se redistribuyen en este repositorio. Para descargarlos:
 ```bash
 git clone https://gitlab.com/ihc4bc-dataset/labels.git <RUTA>/IHC4BC_Ki67/labels
 ```
+
+## Reproducir la tabla principal
+```bash
+pip install -r requirements.txt
+pip install -e .
+python scripts/run_experiments.py --data <RUTA>/IHC4BC_Ki67/labels/Labels/Labels_Ki67
+```
+
+## Pruebas unitarias
+```bash
+python -m pytest
+```
+
 ## Estructura
 
 ```
