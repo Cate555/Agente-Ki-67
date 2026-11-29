@@ -1,8 +1,8 @@
 # Agente de muestreo activo para estimar el índice Ki-67
 
-Agente racional, decisión-teórico, que decide secuencialmente que campos observar en una lámina de inmunohistoquímica Ki-67 para localizar el hotspot (zona de mayor proliferación) y estimar su índice con la menor incertidumbre posible bajo un presupuesto máximo de observaciones. La deliberación usa el valor de la información (VoI) sobre una creencia Beta-Binomial espacial.
+Agente racional, decisión-teórico, que decide secuencialmente qué campos observar en una lámina de inmunohistoquímica Ki-67 para localizar el hotspot (zona de mayor proliferación) y estimar su índice con la menor incertidumbre posible bajo un presupuesto máximo de observaciones. La deliberación usa el valor de la información (VoI) sobre una creencia Beta-Binomial espacial.
 
-El aporte es el agente con la política de decisión de dónde mirar, la percepción que sería el conteo de núcleos positivos/negativos) ocurre a partir de las etiquetas del conjunto de datos.
+El aporte es el agente con la política de decisión de dónde mirar, la percepción que sería el conteo de núcleos positivos/negativos, ocurre a partir de las etiquetas del conjunto de datos.
 
 ## Instalación
 
