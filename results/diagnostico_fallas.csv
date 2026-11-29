@@ -1,0 +1,4 @@
+presupuesto,sesgo_hotspot_agente,frac_subestima_agente,sesgo_hotspot_grilla,frac_subestima_grilla,acierto_isla_agente,frac_pasos_isla_nueva,sesgo_global_agente,n
+20,-0.0393,0.914,-0.0362,0.743,0.314,0.741,-0.0208,35
+40,-0.0145,0.743,-0.0329,0.857,0.457,0.411,-0.0218,35
+60,-0.0132,0.686,-0.0116,0.629,0.486,0.286,-0.0193,35

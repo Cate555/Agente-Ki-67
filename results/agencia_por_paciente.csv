@@ -1,0 +1,4 @@
+presupuesto,n_pacientes,pacientes_agente_mejor,p_value_por_paciente
+20,7,5,0.4062
+40,7,6,0.0234
+60,7,4,0.4062
