@@ -44,7 +44,7 @@ Un solo comando reproduce las tablas, las pruebas estadísticas, el chequeo de s
 Las figuras del informe se generan con `python scripts/figuras_informe.py --out figuras`, que solo lee `results/` y `traces/`.
 
 ## Protocolo
-Las reglas, los antecedentes y las limitaciones del experimento están en [`PROTOCOLO.md`](PROTOCOLO.md). El experimento tiene tres pasos:
+El experimento tiene tres pasos:
 
 1. **Partición** (`scripts/particionar.py`): un solo sorteo, guardado en `config/particion.json`. El script no permite repetirlo.
 2. **Ajuste de kappa** (`scripts/ajustar_kappa.py`): usa solo los 16 pacientes de desarrollo. El valor elegido está en `config/parametros.json` y los errores, en `results/ajuste_kappa.csv`. Para reproducirlo, se usa `--data` con la ruta de los datos y `--out` con otra carpeta.
