@@ -1,0 +1,44 @@
+{
+  "semilla": 20261130,
+  "fecha_sorteo": "2026-11-30T02:15:40+00:00",
+  "sha256_protocolo": "eaf3bf022b14784d978c9f4e8cce55d671bf95d9864e231f9da75997adbe9d49",
+  "sha256_datos": "ecff4fb96246c4890603323f06a39b13fccb43f0de32180c9649021744cd5cfa",
+  "probados_en_diseno": [
+    "Patient_14_15010.csv",
+    "Patient_1_2010.csv",
+    "Patient_24_25010.csv",
+    "Patient_37_38010.csv",
+    "Patient_39_40010.csv",
+    "Patient_41_42010.csv",
+    "Patient_43_44010.csv",
+    "Patient_8_9010.csv"
+  ],
+  "desarrollo": [
+    "Patient_10_55010.csv",
+    "Patient_12_57010.csv",
+    "Patient_13_14010.csv",
+    "Patient_13_58010.csv",
+    "Patient_14_15010.csv",
+    "Patient_19_64010.csv",
+    "Patient_1_2010.csv",
+    "Patient_24_25010.csv",
+    "Patient_26_27010.csv",
+    "Patient_28_29010.csv",
+    "Patient_37_38010.csv",
+    "Patient_39_40010.csv",
+    "Patient_41_42010.csv",
+    "Patient_43_44010.csv",
+    "Patient_5_50010.csv",
+    "Patient_8_9010.csv"
+  ],
+  "reservados": [
+    "Patient_0_45010.csv",
+    "Patient_12_13010.csv",
+    "Patient_14_59010.csv",
+    "Patient_1_46010.csv",
+    "Patient_20_21010.csv",
+    "Patient_20_65010.csv",
+    "Patient_3_48010.csv",
+    "Patient_42_43010.csv"
+  ]
+}

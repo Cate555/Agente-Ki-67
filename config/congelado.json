@@ -1,0 +1,23 @@
+{
+  "fecha": "2026-11-30T02:19:40+00:00",
+  "sha256": {
+    "config/parametros.json": "21b9c997eddcac62b49b524cbde30e1b724cb6cfbb815d948964dd1a3ac2244b",
+    "config/particion.json": "2be5a5e3e75f97f78f4d84f07c079cc155a9792238edd9ccd1a7253314919998",
+    "PROTOCOLO.md": "eaf3bf022b14784d978c9f4e8cce55d671bf95d9864e231f9da75997adbe9d49",
+    "results/ajuste_kappa.csv": "2f6b0042b27ca5ea1fe73a7e2ccc50ab0e12873ead57245c4e9ad5b4e62cd552",
+    "scripts/ajustar_kappa.py": "199f560ed9021339f36189305e8ab3978050056c81a25bc9e59bcd5550e9318d",
+    "scripts/particionar.py": "7271afc410eea2d59d2e6639d6c8f93d51880c566341042d366bd2dd359d5ffe",
+    "scripts/run_experiments.py": "6e7fc330e787460d77fcc54bba7d8975fc6735dc42bbc3f1d16877dc43dc1b3a",
+    "src/agente_ki67/__init__.py": "721e5d768fbeecda4d7ada59f9adfcf5c72b6c28b1bba579f105347d8dbcf9c8",
+    "src/agente_ki67/creencia.py": "21109becc1f9654ce395c3bcf0dd15e477897f6860ae527555731a684cf140aa",
+    "src/agente_ki67/entorno.py": "deb46fc395019be4fa8adf6478730ef2600e0bb6934d7692a22aef4af92c4b1c",
+    "src/agente_ki67/experimento.py": "d23bcf4d2453541a0e80727a9d2ce83a5733c2b59507caba3919859bb849d998",
+    "src/agente_ki67/ihc4bc.py": "6437217cffdb1767e44c469ff558b7ee59605199828203879350a13ed6661e7b",
+    "src/agente_ki67/lineas_base.py": "19911770fb32f09fdb9a7b22e4e2d07a1ec24dfa2762d368a8c452f30210cc77",
+    "src/agente_ki67/metricas.py": "f5834e0fd5fd095f67c6126fd2b7fcd8991896fbdee4973d4b524b8599f85721",
+    "src/agente_ki67/particion.py": "e171ad3d339e0eb9436ab348797104d3fb9f10a9316f1c5fc878518008ee2905",
+    "src/agente_ki67/politica.py": "c31701a5027c92c950c16475377a1b679569b10828c65caec3935b291785e52c",
+    "src/agente_ki67/seguridad.py": "0d41b3cbc836ecda525194f69a5f1889d97c862dcd41f0315e2372788ef494ed",
+    "src/agente_ki67/trazas.py": "3d572f08d79e861d48d2d6d470687c5eb6ec02b1a223bcef4c6cf0679d8afc33"
+  }
+}

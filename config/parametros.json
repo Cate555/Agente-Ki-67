@@ -1,0 +1,22 @@
+{
+  "kappa": 2.0,
+  "pacientes_de_ajuste": [
+    "Patient_10_55010.csv",
+    "Patient_12_57010.csv",
+    "Patient_13_14010.csv",
+    "Patient_13_58010.csv",
+    "Patient_14_15010.csv",
+    "Patient_19_64010.csv",
+    "Patient_1_2010.csv",
+    "Patient_24_25010.csv",
+    "Patient_26_27010.csv",
+    "Patient_28_29010.csv",
+    "Patient_37_38010.csv",
+    "Patient_39_40010.csv",
+    "Patient_41_42010.csv",
+    "Patient_43_44010.csv",
+    "Patient_5_50010.csv",
+    "Patient_8_9010.csv"
+  ],
+  "fecha_ajuste": "2026-11-30T02:19:40+00:00"
+}
