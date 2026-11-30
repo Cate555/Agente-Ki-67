@@ -56,7 +56,7 @@ class Episodio:
     def hotspot(self, min_celulas: int = MIN_CELULAS_HOTSPOT):
         """Hotspot verdadero = campo de mayor índice con >= min_celulas núcleos.
 
-        Devuelve (isla, (fila, col), indice). En IHC4BC cada parche ya supera el mínimo.
+        Devuelve (isla, (fila, col), indice). El mínimo excluye los campos con menos de 500 núcleos.
         """
         mejor = (-1, None, -1.0)
         for i, isla in enumerate(self.islas):
