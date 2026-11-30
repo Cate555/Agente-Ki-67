@@ -1,0 +1,4 @@
+presupuesto,n,sesgo_hotspot,frac_subestima,frac_pasos_isla_nueva,frac_pasos_incertidumbre_tope,frac_reporta_campo_no_observado,acierto_isla
+20,40,-0.034198,0.925,0.74625,0.9975,0.225,0.275
+40,40,-0.019035,0.775,0.403125,0.975,0.025,0.425
+60,40,-0.015504,0.725,0.26875,0.960417,0.0,0.375

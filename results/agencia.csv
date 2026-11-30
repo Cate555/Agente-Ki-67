@@ -1,0 +1,4 @@
+rival,unidad,n_pares,err_agente,err_rival,gana_agente,p_value
+grilla,paciente,8,0.02667,0.027768,4,0.527344
+greedy,paciente,8,0.02667,0.031125,3,0.421875
+aleatorio,paciente,8,0.02667,0.02938,4,0.371094
