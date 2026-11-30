@@ -86,7 +86,6 @@ Son 33 pruebas. Requiere haber hecho antes la instalación.
 
 ```
 Agente-Ki-67/
-├── PROTOCOLO.md         # reglas, antecedentes y limitaciones del experimento
 ├── config/              # partición, kappa y huellas SHA-256 del código congelado
 ├── src/agente_ki67/     # paquete: entorno, creencia, política, líneas base, métricas, partición, experimento, seguridad, trazas
 ├── scripts/             # partición, ajuste de kappa, run_experiments.py (comando único) y figuras
